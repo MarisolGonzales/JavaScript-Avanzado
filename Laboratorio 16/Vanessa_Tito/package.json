@@ -1,0 +1,10 @@
+{
+  "name": "laboratorio-16-vanessa-tito",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "api": "node api/server.mjs",
+    "test": "node --test api/server.test.mjs tests/http.test.mjs"
+  }
+}

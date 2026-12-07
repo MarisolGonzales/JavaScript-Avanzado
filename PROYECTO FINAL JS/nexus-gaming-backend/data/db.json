@@ -2155,7 +2155,15 @@
         "9": 19,
         "10": 1
       },
-      "carritos": {},
+      "carritos": {
+        "vanessa@utp.edu.pe": [
+          {
+            "idJuego": 6,
+            "cantidad": 1,
+            "tipoEntrega": "DIGITAL"
+          }
+        ]
+      },
       "pedidos": [
         {
           "codigo": "NX-CUS-000001",
