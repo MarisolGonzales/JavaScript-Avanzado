@@ -2153,7 +2153,7 @@
         "7": 25,
         "8": 44,
         "9": 19,
-        "10": 2
+        "10": 1
       },
       "carritos": {},
       "pedidos": [
@@ -4036,11 +4036,81 @@
               "fecha": "2026-11-19T10:43:36.954Z"
             }
           ]
+        },
+        {
+          "codigo": "NX-CUS-000026",
+          "nodo": "CENTRO",
+          "usuario": "vanessa@utp.edu.pe",
+          "estado": "ENTREGADO",
+          "total": 119.9,
+          "fecha": "2026-11-20T21:40:38.523Z",
+          "fechaEntrega": "2026-11-20T21:40:38.523Z",
+          "items": [
+            {
+              "idJuego": 10,
+              "titulo": "Resident Evil 4",
+              "imagen": "assets/img/resident-evil-4.jpg",
+              "cantidad": 1,
+              "precioUnitario": 119.9,
+              "subtotal": 119.9,
+              "tipoEntrega": "DIGITAL",
+              "claveDigital": "JVSBV-2YMM8-TRCCR"
+            }
+          ],
+          "pago": {
+            "metodo": "YAPE",
+            "referencia": "Op. 89258462",
+            "monto": 119.9,
+            "estado": "APROBADO",
+            "fecha": "2026-11-20T21:40:38.523Z"
+          },
+          "comprobante": {
+            "tipo": "BOLETA",
+            "serie": "B003",
+            "numero": 21,
+            "numeroCompleto": "B003-00000021",
+            "receptor": {
+              "tipoDoc": "DNI",
+              "documento": "77482939",
+              "nombre": "Vanessa Tito",
+              "direccion": null
+            },
+            "subtotal": 101.61,
+            "igv": 18.29,
+            "total": 119.9,
+            "emitidoEn": "2026-11-20T21:40:38.523Z"
+          },
+          "entrega": {
+            "zona": "Lima",
+            "canal": "BIBLIOTECA",
+            "destinatario": null,
+            "mensaje": null
+          },
+          "historial": [
+            {
+              "estadoAnterior": null,
+              "estadoNuevo": "PENDIENTE",
+              "comentario": "Pedido creado",
+              "fecha": "2026-11-20T21:40:38.523Z"
+            },
+            {
+              "estadoAnterior": "PENDIENTE",
+              "estadoNuevo": "PAGADO",
+              "comentario": "Pago aprobado con Yape",
+              "fecha": "2026-11-20T21:40:38.523Z"
+            },
+            {
+              "estadoAnterior": "PAGADO",
+              "estadoNuevo": "ENTREGADO",
+              "comentario": "Claves entregadas en tu biblioteca",
+              "fecha": "2026-11-20T21:40:38.523Z"
+            }
+          ]
         }
       ],
-      "seqPedido": 25,
+      "seqPedido": 26,
       "seqComprobante": {
-        "boleta": 20,
+        "boleta": 21,
         "factura": 5
       }
     }
